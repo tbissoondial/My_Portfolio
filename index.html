@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Tajram Bissoondial, a senior data analyst specializing in behavioral health, healthcare analytics, and clinical outcome reporting.">
+  <meta name="description" content="Portfolio of Tajram Bissoondial, a senior data analyst specializing in behavioral health and healthcare analytics, with machine learning projects in Python.">
   <title>Tajram Bissoondial | Senior Data Analyst</title>
   <style>
     :root {
@@ -247,6 +247,78 @@
       margin-top: 0.35rem;
     }
 
+    .project-grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--accent);
+      display: flex;
+      flex-direction: column;
+      padding: 1.4rem;
+    }
+
+    .section .project-tag {
+      color: var(--accent-dark);
+      font-family: Arial, sans-serif;
+      font-size: 0.72rem;
+      font-weight: bold;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+    }
+
+    .project-card h3 {
+      font-size: 1.2rem;
+      line-height: 1.25;
+      margin-bottom: 0.6rem;
+    }
+
+    .section .project-card p {
+      font-family: Arial, sans-serif;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .section .project-result {
+      background: var(--highlight);
+      color: var(--ink);
+      font-family: Arial, sans-serif;
+      font-size: 0.88rem;
+      font-weight: bold;
+      margin: 1rem 0;
+      padding: 0.6rem 0.75rem;
+    }
+
+    .section .project-tools {
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 0.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .project-link {
+      color: var(--accent-dark);
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      font-weight: bold;
+      margin-top: auto;
+      text-decoration: none;
+    }
+
+    .project-link:hover,
+    .project-link:focus {
+      text-decoration: underline;
+    }
+
+    .section .projects-intro {
+      margin-bottom: 1.75rem;
+    }
+
     .education-list {
       display: grid;
       gap: 1.5rem;
@@ -268,6 +340,12 @@
       font-size: 0.8rem;
       padding: 1.5rem 2rem 2.5rem;
       text-align: center;
+    }
+
+    @media (max-width: 980px) {
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 700px) {
@@ -338,6 +416,7 @@
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -350,7 +429,7 @@
       <div>
         <p class="eyebrow">Senior data analyst · behavioral health &amp; clinical analytics</p>
         <h1 id="welcome-heading">Hello, I’m Tajram.</h1>
-        <p class="hero-copy">I turn behavioral health and clinical data into clear decisions, stronger dashboards, and better access to quality mental health care.</p>
+        <p class="hero-copy">I turn behavioral health and clinical data into clear decisions, stronger dashboards, and better access to quality mental health care. Now adding machine learning to the toolkit.</p>
       </div>
       <div class="hero-mark" aria-hidden="true"><strong>TB</strong></div>
     </section>
@@ -359,7 +438,7 @@
       <p class="section-label">01 / About me</p>
       <div>
         <h2 id="about-heading">Analytics that connect outcomes to action.</h2>
-        <p>Results-driven Senior Data Analyst with 7+ years in behavioral health and healthcare analytics. I specialize in SQL, Python, Tableau, Power BI, KPI reporting, quality-of-care analytics, executive dashboarding, and federal grant reporting across community mental health and clinical programs.</p>
+        <p>Healthcare data analyst with 7+ years working with clinical data, including 4+ years in analytics roles. Most recently I was the lead analyst for 20 behavioral health programs serving 5,000+ clients, turning treatment-plan data into program KPIs and federal grant reporting. I specialize in SQL, Python, R, Tableau, and Power BI, and I'm now adding machine learning and statistical testing through the TripleTen Data Science bootcamp.</p>
       </div>
     </section>
 
@@ -374,7 +453,7 @@
           </article>
           <article class="skill">
             <h3>Data &amp; Programming</h3>
-            <p>SQL (advanced), reusable SQL data models, Python, and R for healthcare analytics and reporting automation.</p>
+            <p>SQL (advanced), reusable SQL data models, Python (pandas, scikit-learn, SciPy, Matplotlib), and R for healthcare analytics and reporting automation.</p>
           </article>
           <article class="skill">
             <h3>AI &amp; Automation</h3>
@@ -385,6 +464,10 @@
             <p>EMR systems, HIPAA, Joint Commission accreditation, CCBHC programming, and federal grant reporting.</p>
           </article>
           <article class="skill">
+            <h3>Machine Learning &amp; Statistics</h3>
+            <p>Classification models (random forest, decision tree, logistic regression), class imbalance handling, model evaluation, and hypothesis testing.</p>
+          </article>
+          <article class="skill">
             <h3>Core Competencies</h3>
             <p>KPI definition, clinical outcome monitoring, quality-of-care analytics, executive communication, and stakeholder training.</p>
           </article>
@@ -392,8 +475,42 @@
       </div>
     </section>
 
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <p class="section-label">03 / Projects</p>
+      <div>
+        <h2 id="projects-heading">Models and analysis, start to finish.</h2>
+        <p class="projects-intro">Selected projects from the TripleTen Data Science bootcamp. Each one links to a summary and the full Jupyter notebook.</p>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-tag">Machine learning</p>
+            <h3>Customer Churn Prediction</h3>
+            <p>Predicted which of 10,000 bank customers were likely to leave, correcting a 4-to-1 class imbalance and comparing four ways to fix it across three model types.</p>
+            <p class="project-result">Test F1 0.606 (target 0.59) · AUC-ROC 0.859</p>
+            <p class="project-tools">Python · pandas · scikit-learn · Matplotlib</p>
+            <a class="project-link" href="https://github.com/tbissoondial/My_Portfolio/tree/main/projects/customer-churn-prediction" target="_blank" rel="noreferrer">View project →</a>
+          </article>
+          <article class="project-card">
+            <p class="project-tag">Machine learning</p>
+            <h3>Mobile Plan Recommendation Model</h3>
+            <p>Built a model that recommends the right mobile plan from 3,214 customers' calls, texts, and data use, comparing decision tree, random forest, and logistic regression.</p>
+            <p class="project-result">0.81 test accuracy vs. 0.69 baseline</p>
+            <p class="project-tools">Python · pandas · scikit-learn · Matplotlib</p>
+            <a class="project-link" href="https://github.com/tbissoondial/My_Portfolio/tree/main/projects/mobile-plan-recommendation" target="_blank" rel="noreferrer">View project →</a>
+          </article>
+          <article class="project-card">
+            <p class="project-tag">Statistics</p>
+            <h3>Which Plan Brings in More Revenue?</h3>
+            <p>Combined five tables for 500 customers, rebuilt monthly billing with overage charges, and tested whether revenue differs by plan and region.</p>
+            <p class="project-result">$72 vs. $61 per month, p &lt; 0.001</p>
+            <p class="project-tools">Python · pandas · SciPy · Matplotlib</p>
+            <a class="project-link" href="https://github.com/tbissoondial/My_Portfolio/tree/main/projects/telecom-plan-revenue-analysis" target="_blank" rel="noreferrer">View project →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="experience" aria-labelledby="experience-heading">
-      <p class="section-label">03 / Experience</p>
+      <p class="section-label">04 / Experience</p>
       <div>
         <h2 id="experience-heading">Building systems that make progress visible.</h2>
         <div class="experience-list">
@@ -401,30 +518,30 @@
             <h3>Senior Data Analyst</h3>
             <p class="experience-meta">The Jewish Board for Family &amp; Children Services · New York, NY · 06/2024 - 06/2026</p>
             <ul>
-              <li>Served as the dedicated analyst for the CBH and CCBHC programs, analyzing mental health outcomes from clinician treatment plans and turning them into monthly KPIs reviewed with program managers and annual KPIs reported to federal grant funders.</li>
-              <li>Built reusable SQL data models feeding Microsoft Power Apps so staff see refreshed client quality-of-care data.</li>
-              <li>Used Claude Code to build web trackers that monitor clinicians’ daily progress-note completion.</li>
-              <li>Designed and maintained executive dashboards and KPI scorecards in Tableau and Power BI to monitor clinical outcomes and grant performance.</li>
-              <li>Delivered live and recorded trainings for leadership on Tableau and Power BI dashboards, enabling them to track program progress in meetings with staff.</li>
+              <li>Lead analyst for 20 CBH and CCBHC programs serving 5,000+ clients; turned treatment-plan outcomes into monthly KPIs for program managers and annual KPIs for federal grant funders.</li>
+              <li>Built web-based progress-note trackers with Claude Code that monitor clinicians’ daily documentation, improving note completion rates by 45%.</li>
+              <li>Designed reusable SQL data models powering Microsoft Power Apps, giving staff across all 20 programs refreshed client quality-of-care data; trained leadership (live and recorded) on the dashboards.</li>
+              <li>Built 10 Tableau and Power BI dashboards tracking total, new, and returning clients, no-show and rebooking rates, note completion, demographics and locations, and satisfaction surveys.</li>
+              <li>Linked client insurance data to per-visit reimbursement, comparing in-person and telehealth payouts by payer.</li>
+              <li>Built a federal grant KPI scorecard for CCBHC programs in Brooklyn, the Bronx, Manhattan, and Staten Island; automated recurring funder reports to meet federal, state, and private requirements.</li>
             </ul>
           </article>
           <article class="experience-item">
             <h3>Data Analyst – Behavioral Health &amp; Oncology</h3>
             <p class="experience-meta">St. John's Episcopal Hospital · Far Rockaway, NY · 03/2023 - 06/2024</p>
             <ul>
-              <li>Built reusable SQL data models feeding Power Apps so staff could track refreshed client quality-of-care data.</li>
-              <li>Managed reporting for $1M in grant funding and developed 20+ executive dashboards supporting 50+ programs.</li>
-              <li>Led the paper-to-electronic transition of patient satisfaction surveys, producing KPI reports for management.</li>
-              <li>Built oncology financial dashboards tracking month-over-month revenue and expense ratios; reduced reporting time by 40% through automation.</li>
-              <li>Trained leadership on Tableau and Power BI dashboards used to review program progress.</li>
+              <li>Developed 20+ executive dashboards supporting 50+ programs and managed reporting for $1M in grant funding.</li>
+              <li>Cut oncology financial reporting time by 40% by automating month-over-month revenue and expense dashboards.</li>
+              <li>Led the move of patient satisfaction surveys from paper to electronic, producing KPI reports for management.</li>
+              <li>Created SQL data models behind Power Apps quality-of-care tools and trained leadership on Tableau and Power BI dashboards.</li>
             </ul>
           </article>
           <article class="experience-item">
             <h3>Business Data Analyst</h3>
             <p class="experience-meta">Americare Inc. · Brooklyn, NY · 04/2022 - 03/2023</p>
             <ul>
-              <li>Collaborated with management to design performance improvement initiatives across the organization.</li>
-              <li>Monitored regulatory compliance and conducted audits and investigations while maintaining confidentiality and attorney-client privilege protocols.</li>
+              <li>Analyzed operational data with management to design and track performance improvement initiatives across the organization.</li>
+              <li>Conducted regulatory compliance audits and investigations, handling sensitive records under confidentiality and attorney-client privilege protocols.</li>
             </ul>
           </article>
           <article class="experience-item">
@@ -440,10 +557,14 @@
     </section>
 
     <section class="section" id="education" aria-labelledby="education-heading">
-      <p class="section-label">04 / Education</p>
+      <p class="section-label">05 / Education</p>
       <div>
         <h2 id="education-heading">Grounded in business and biomedical informatics.</h2>
         <div class="education-list">
+          <article class="education-item">
+            <h3>Data Science Bootcamp</h3>
+            <p class="education-meta">TripleTen · Online · In progress</p>
+          </article>
           <article class="education-item">
             <h3>M.S. Business Analytics</h3>
             <p class="education-meta">Adelphi University · Garden City, NY · August 2022</p>
@@ -458,7 +579,7 @@
   </main>
 
   <footer id="contact">
-    <p>South Ozone Park, NY · <a href="tel:+17188105593">718-810-5593</a> · <a href="mailto:Bissoondialt0974@gmail.com">Bissoondialt0974@gmail.com</a> · <a href="https://linkedin.com/in/tajram-bissoondial" target="_blank" rel="noreferrer">LinkedIn</a></p>
+    <p>South Ozone Park, NY · <a href="tel:+17188105593">718-810-5593</a> · <a href="mailto:Bissoondialt0974@gmail.com">Bissoondialt0974@gmail.com</a> · <a href="https://linkedin.com/in/tajram-bissoondial" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/tbissoondial" target="_blank" rel="noreferrer">GitHub</a></p>
   </footer>
 </body>
 </html>
