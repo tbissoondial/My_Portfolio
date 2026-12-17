@@ -250,7 +250,7 @@
     .project-grid {
       display: grid;
       gap: 1rem;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .project-card {
@@ -465,7 +465,7 @@
           </article>
           <article class="skill">
             <h3>Machine Learning &amp; Statistics</h3>
-            <p>Classification models (random forest, decision tree, logistic regression), class imbalance handling, model evaluation, and hypothesis testing.</p>
+            <p>Classification models (random forest, decision tree, logistic regression), class imbalance handling, model evaluation, hypothesis testing, and AI-assisted text classification with human validation.</p>
           </article>
           <article class="skill">
             <h3>Core Competencies</h3>
@@ -479,8 +479,16 @@
       <p class="section-label">03 / Projects</p>
       <div>
         <h2 id="projects-heading">Models and analysis, start to finish.</h2>
-        <p class="projects-intro">Selected projects from the TripleTen Data Science bootcamp. Each one links to a summary and the full Jupyter notebook.</p>
+        <p class="projects-intro">An independent AI-assisted analysis, plus selected projects from the TripleTen Data Science bootcamp. Each one links to a summary and the full Jupyter notebook.</p>
         <div class="project-grid">
+          <article class="project-card">
+            <p class="project-tag">AI · Voice of the customer</p>
+            <h3>Teletherapy Voice of the Customer</h3>
+            <p>Used Claude to classify 600 reviews of 10 therapy and peer-support apps into a 12-theme taxonomy with severity levels, checked every AI quote against its source, and validated the labels against 100 of my own blind labels.</p>
+            <p class="project-result">Billing was the top serious issue among unhappy members; 1 in 9 negative reviews was a critical safety or privacy issue</p>
+            <p class="project-tools">Python · pandas · Claude API · scikit-learn · Matplotlib</p>
+            <a class="project-link" href="https://github.com/tbissoondial/teletherapy-voice-of-customer" target="_blank" rel="noreferrer">View project →</a>
+          </article>
           <article class="project-card">
             <p class="project-tag">Machine learning</p>
             <h3>Customer Churn Prediction</h3>
